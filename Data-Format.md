@@ -44,6 +44,7 @@ Data format proposal for Schools
             'String'
         ]
     },
+    created_at: '2012-04-23T18:25:43.51Z',
     last_updated: '2012-04-23T18:25:43.51Z'
 }
 ```
