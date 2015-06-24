@@ -1,4 +1,4 @@
-Data format suggestion for Schools
+Data format proposal for Schools
 
 ```javascript
 {
