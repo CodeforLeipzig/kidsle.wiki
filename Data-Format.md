@@ -1,6 +1,6 @@
 Data format proposal for Schools
 
-```
+```javascript
 {
     type: 'Feature',
     geometry: {
