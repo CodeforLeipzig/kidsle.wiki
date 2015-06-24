@@ -2,6 +2,7 @@ Data format proposal for Schools
 
 ```javascript
 {
+    uuid: int,
     type: 'Feature',
     geometry: {
         type: 'Point',
@@ -12,19 +13,37 @@ Data format proposal for Schools
     },
     properties: {
         name: 'String',
+        website: 'String',
         address: {
             street: 'String',
+            district: 'string',
             city: 'String',
             zip: 'String'
         },
         contact: {
             email: 'String',
-            name: 'String'
+            name: 'String',
+            phone: 'string',
+            fax: 'string'
         },
-        url: 'String',
         description: 'String',
-        offer: 'String',
-        type: 'String'
-    }
+        offer: [
+            foreign_languages: [
+                'String',
+                'String'
+            ],
+            special: [
+                'String',
+                'String'
+            ]
+        ],
+        type_of_school: 'String',
+        kind_of_school: 'String',
+        puplic_transport: [
+            'String',
+            'String'
+        ]
+    },
+    last_updated: '2012-04-23T18:25:43.51Z'
 }
 ```
