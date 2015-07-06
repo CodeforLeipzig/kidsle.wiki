@@ -8,7 +8,7 @@ All of the following data structures are based up on the [Geojson](http://geojso
 
 ```json
 {
-    uuid: numer,
+    uuid: number,
     type: 'Feature',
     geometry: {
         type: 'Point',
