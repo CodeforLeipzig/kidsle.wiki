@@ -140,7 +140,7 @@ All of the following data structures are based up on the [Geojson](http://geojso
                 ],
                 constructoin_work: false
             ],
-            available_places': number,
+            available_places: number,
             waiting_list: 'string',
             number_of_nursery_nurse: number,
             kids_per_nursery_nurse: number,
