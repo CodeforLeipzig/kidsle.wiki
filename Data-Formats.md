@@ -6,7 +6,7 @@ All of the following data structures are based up on the [Geojson](http://geojso
  
 ## Data format proposal for Schools
 
-```json
+```javascript
 {
     uuid: number,
     type: 'Feature',
