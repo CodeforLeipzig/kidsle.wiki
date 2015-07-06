@@ -1,8 +1,5 @@
-
+# API Endpoints
 All of the following data structures are based up on the [Geojson](http://geojson.org/)  format
-
-
-
  
 ## Data format proposal for Schools
 
@@ -84,7 +81,6 @@ All of the following data structures are based up on the [Geojson](http://geojso
 }
 ```
 
-
 ## Data format proposal for Kitas
 
 ```javascript
@@ -153,6 +149,56 @@ All of the following data structures are based up on the [Geojson](http://geojso
                     'String'
                 ]
             },
+            puplic_transport: [
+                'String',
+                'String'
+            ]
+        },
+    }
+}
+```
+
+## Data format proposal for Playgrounds
+
+```javascript
+{
+    uuid: number,
+    type: 'Feature',
+    geometry: {
+        type: 'Point',
+        coordinates: [
+            int,
+            number
+        ]
+    },
+    created_at: '2012-04-23T18:25:43.51Z',
+    last_updated: '2012-04-23T18:25:43.51Z',
+    properties: {
+        name: 'String',
+        website: 'String',
+        address: {
+            street: 'String',
+            district: 'string',
+            city: 'String',
+            zip: 'String'
+        },
+        contact: {
+            email: 'String',
+            name: 'String',
+            phone: 'string',
+            fax: 'string'
+        },
+        description: 'String',
+        additional_information: {
+            equipment: [
+               'String',
+               'String'
+            ],
+            under_constructoin_work: boolean,
+            building_date: '2012-04-23T18:25:43.51Z',
+            last_maintaining_date': '2012-04-23T18:25:43.51Z',
+            size: '130',
+            size_scale_unit': 'm²',
             puplic_transport: [
                 'String',
                 'String'
